@@ -1,0 +1,85 @@
+{
+  "business_name": "Galaxy Mobile Accessories",
+  "fallback_contact": "WhatsApp 0300-1234567",
+  "threshold": 0.18,
+  "faqs": [
+    {
+      "question": "What are your opening hours?",
+      "answer": "We are open Monday to Saturday, 10 AM to 9 PM. Sunday we open 4 PM to 9 PM.",
+      "keywords": [
+        "hours",
+        "timing",
+        "open",
+        "close"
+      ]
+    },
+    {
+      "question": "Where is your store located?",
+      "answer": "Shop 12, Main Bazaar Road, Sukkur. Next to the city post office.",
+      "keywords": [
+        "location",
+        "address",
+        "where"
+      ]
+    },
+    {
+      "question": "How much is delivery and how long does it take?",
+      "answer": "Delivery is PKR 250 nationwide and free on orders above PKR 3,000. Orders arrive in 2-4 working days.",
+      "keywords": [
+        "delivery",
+        "shipping",
+        "charges",
+        "cost"
+      ]
+    },
+    {
+      "question": "How can I pay?",
+      "answer": "We accept cash on delivery, Easypaisa and JazzCash. Send payment only to the number on your invoice.",
+      "keywords": [
+        "payment",
+        "easypaisa",
+        "jazzcash",
+        "cod",
+        "cash"
+      ]
+    },
+    {
+      "question": "What is your return and refund policy?",
+      "answer": "Unused items can be returned within 7 days with the receipt. Faulty items are replaced within 14 days.",
+      "keywords": [
+        "return",
+        "refund",
+        "exchange",
+        "faulty"
+      ]
+    },
+    {
+      "question": "Do your products have a warranty?",
+      "answer": "Chargers and cables carry a 3-month warranty. Keep your receipt for any claim.",
+      "keywords": [
+        "warranty",
+        "guarantee",
+        "claim"
+      ]
+    },
+    {
+      "question": "How do I place an order?",
+      "answer": "Send the product name on WhatsApp or order through the website. We confirm every order before dispatch.",
+      "keywords": [
+        "order",
+        "buy",
+        "purchase"
+      ]
+    },
+    {
+      "question": "Do you have any discount offers?",
+      "answer": "Orders above PKR 3,000 get free delivery. Student discount is 10% with a valid student card.",
+      "keywords": [
+        "discount",
+        "offer",
+        "sale",
+        "student"
+      ]
+    }
+  ]
+}
